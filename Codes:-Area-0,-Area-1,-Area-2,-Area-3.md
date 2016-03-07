@@ -5,7 +5,6 @@
 
 `while(True):`
 	`if(area == "0"):`
-		`#Menu of the game.`
 		`print("Welcome to (Name of Game TBD) \n Type in a number to proceed \n 1. Start \n 2. Quit")`
 		`userInput = input("")`
 
