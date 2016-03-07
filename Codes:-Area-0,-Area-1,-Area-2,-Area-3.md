@@ -1,18 +1,7 @@
 `import sys
 import time
 
-#The game consists of six area being, Blacksmith, Church, Street
-#Guard Barrack, Home, Mage Tower. Six states are required
-
 area = "0"
-#Additional state/area will be required due to additional dialogue 
-#Choices or tutorial/menu other areas etc.
-
-#Will put function on hold until a proper structure is created
-#Function probably used for invalid input
-#def invalidInput(PInput):
-#	if(PInput == 0):
-#		print("Invalid response, try again")
 
 while(True):
 	if(area == "0"):
@@ -43,7 +32,6 @@ while(True):
 		area = "2"
 		#The game begins and move towards its first scene
 
-#___________PLAYER HOME, AREA IS 2, _________________________________
 	if(area == "2"):
 		print("____________________________________________")
 		hidHomeDialogue = 0
@@ -80,7 +68,7 @@ while(True):
 
 		if(playerResp == "2"):
 			dialogueA1 = areaOne("3")
-#--------------------------------------------------------------------
+
 		if(dialogueA1 == 1):
 				print("'I'm the morning messenger sir. I am suppose to wake you this morning'")
 				time.sleep(1)
@@ -109,7 +97,7 @@ while(True):
 				print("Morning Messenger:'Morning sir, now that I've woke you, I must wake the others.'")
 				time.sleep(1)
 				print("The tattered man ran down the street and continue knocking on doors")
-#--------------------------------------------------------------------
+
 		
 		time.sleep(2)
 		print("Today is your first day on the job.")
@@ -124,11 +112,11 @@ while(True):
 		time.sleep(2)
 		print("And proceeded to the guard barrack.")
 		area = "3"
-#-----------------Codes for Dialogue when returning home-------------
+
 		#if(hidHomeDialogue == 1 and ):
 			#If this is the second time player is in area 2 then different dialogue will be triggered even if the state is the same
 
-#___________GUARD BARRACK, AREA IS 3,_______________________________
+
 #Hidden Dialogue:Change the varaible that causes different if statement
 	if(area == "3"):
 		print("____________________________________________")
@@ -144,7 +132,7 @@ while(True):
 		print("Captain Leis: 'Welcome " + name + ". We've been expecting you.'")
 		print("1. 'Morning Captain!'' \n2.'Greetings Captain Leis' \n3.'")
 
-	#--------------------------Dialogue with Partner-----------------
+
 		time.sleep(3)
 		print("You approach your new partner \nwho sits at one of the table piled with cards and coins")
 		time.sleep(2)
