@@ -1,4 +1,4 @@
-# Notes:
+**Notes:**
 
 #define NOTE_B0  31
 #define NOTE_C1  33
@@ -91,7 +91,7 @@
 #define NOTE_DS8 4978
 
 
-# CODE: 
+**CODE: **
 #include "pitches.h"
 
 
