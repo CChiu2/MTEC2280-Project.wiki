@@ -11,8 +11,7 @@ void setup() {
 // iterate over the notes of the melody:
 for (int thisNote = 0; thisNote < 18; thisNote++) {
 
-// to calculate the note duration, take one second
-// divided by the note type.
+
 //e.g. quarter note = 1000 / 4, eighth note = 1000/8, etc.
 int noteDuration = 300 * noteDurations[thisNote];
 tone(8, melody[thisNote],noteDuration);
@@ -23,5 +22,14 @@ delay(noteDuration +30);
 }
 
 void loop() {
-// no need to repeat the melody.
+for (int thisNote = 0; thisNote < 18; thisNote++)
+ {
+
+int noteDuration = 300 * noteDurations[thisNote];
+tone(8, melody[thisNote],noteDuration);
+
+delay(noteDuration +30);
+}
+
+    
 }
