@@ -25,9 +25,15 @@ working on the second song, wasn't coming to me as the first, but i got a few ke
 
 # Date: May 9th - 11th
 
-Sick.. food poisoning from a bad sushi place, even tho it tasted good.... 
+Sick.. food poisoning from a bad sushi place, even tho it tasted good.... Emailed my partner and professor.
+
+# Date: May 16th 2016 - 2:00 pm 
+Back to class, last week of classes... Trying to understand the code for connecting the Arduino to the Python3
+Looking at the example the prof. Left, Looks confusing to me and my partner. trying to fit it into my code took me some time. finish codes for melody and the serial did work when the prof. help me.
 
 
+# Date: May 18th 2016 - 2:00 pm 
+Last day of class, finish codes for melody and the serial did work when the prof. help me. 
 
 
 
