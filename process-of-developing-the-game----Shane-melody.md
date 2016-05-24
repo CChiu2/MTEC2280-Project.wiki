@@ -1,0 +1,24 @@
+# Date: April 29th 2016 - 5:00pm
+
+Making melody for game, but it's key's are all different. Trying to make something work.Googling different types of keys, Finding other types of melody that other people completes. Found Mario Kart. interesting but to hype up for what melody we are thinking of.
+
+# Date: April 30th 2016 - 7:00 pm 
+Kinda got an understanding for the keys, not really but have examples to go based on from a high note to a low note, started to mess around with the notes a little, some came out terrible, but the some came out annoying after a while. so far progress is in work
+
+# Date: May 1st 2016 - 1;00pm
+Work in progress as some notes are falling into key. sounding great, but then after my first melody parargraphs they didn't seem to have much of a mix, so i copy it over and start blending those keys together. started to work. 
+
+It's about 5:00pm mixing these keys together but i got one song down, seem a bit large tho for the uno. Gonna ask the professor on monday 
+
+# Date: May 2nd 2016 - 2:00 pm 
+Class/project meeting to see what has been done over the spring break, i finish one song, working on the second one. Showed it to prof. Rodriguez, it was coming up with a error/data full on the Arduino, help me by saying creating a loop or reduce the keys since it so long. 
+
+So far so good on the track to finishing my part of the project.
+
+# Date: May 4th 2016 - 2:00 pm 
+Class again, today we are working on or project and i'm trying to figure out what other meoldy i could come up with.
+
+
+
+
+
