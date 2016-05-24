@@ -16,7 +16,16 @@ Class/project meeting to see what has been done over the spring break, i finish 
 So far so good on the track to finishing my part of the project.
 
 # Date: May 4th 2016 - 2:00 pm 
-Class again, today we are working on or project and i'm trying to figure out what other meoldy i could come up with.
+Class again, today we are working on or project and i'm trying to figure out what other meoldy i could come up with. Was  stuck for a while in class so kenny asked me to make a basic 3 lED code so we could use it for our project as well. Class was over 
+
+It's 5 pm, i made the basic 3 LED code and sent it to the wiki.
+
+# May 6th - 7:00pm
+working on the second song, wasn't coming to me as the first, but i got a few keys down. This one wasn't as long,but i loop it so it can keep playing, sent to the wiki.
+
+# Date: May 9th - 11th
+
+Sick.. food poisoning from a bad sushi place, even tho it tasted good.... 
 
 
 
