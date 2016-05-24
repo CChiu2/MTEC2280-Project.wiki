@@ -33,7 +33,9 @@ Looking at the example the prof. Left, Looks confusing to me and my partner. try
 
 
 # Date: May 18th 2016 - 2:00 pm 
-Last day of class, finish codes for melody and the serial did work when the prof. help me. 
+Last day of class, finish codes, had to do work on 2 finals classes, so i couldn't  come to class, but it was fine with my partner. Emailed the professor, to make sure.
 
+# FINALS WEEK 
+Working on Arduino to python, difficult work happening right now, trying to make it work.... hope we can.
 
 
