@@ -4,4 +4,24 @@ For our future goal we wish to finish the game with at least two mode of game pl
 Besides finishing the code itself we also wish to implement music to the menu theme or variation of the same song with different tempo based on whether the game has reached a high or low point. We also will implement three LED that will turn on based on how well the player is interrogating the suspect or witness with green being, not so well, yellow being the suspect or witness is on edge or showing suspicious behavior/withheld evidence and last with red indicating that the suspect or witness is starting to become fluster and displays contradictions and inconsistency.
 
 ####The Project:
-The project functions to an extend. The testing version and actual version runs without any visible syntax error. There are several oddity such as the repeat of different if statements or if statements that are not suppose to run are running but for the most part the game can run a great deal without hitting an error(on the testing version anyway). 
+The project functions to an extend. The testing version and actual version runs without any visible syntax error. There are several oddity such as the repeat of different if statements or if statements that are not suppose to run are running but for the most part the game can run a great deal without hitting an error(on the testing version anyway). Most of it consist of print statement and if statements in nested if statements. 
+
+PICTURE OF IF STATEMENT ALONG WITH BOOLEAN
+
+Several areas or states that contain hidden dialogue that are triggered by an additional boolean was the most problematic for either one or two problem.
+
+1. The first person is that the boolean aren't define. In order to fix this, I place the boolean on top of the code and have it as false as a default until it becomes true and execute the if statement.
+
+2. The second problem being that when the first if statement such as 
+
+PICTURE OF CODE: IF(AREA == 2):
+
+runs the other if statement...
+
+PICTURE OF CODE: IF(AREA == 2 AND SOME BOOLEAN == TRUE):
+
+and causes the two statement to run together. In order to fix this I added a false to the first statement..
+
+PICTURE OF CODE: IF(AREA == 2 AND SOME BOOLEAN == FALSE):
+
+so the first code won't run. Since most of the code are print statement there isn't a great deal of issue. The other problematic area is working with the inventory and the notepad. 
