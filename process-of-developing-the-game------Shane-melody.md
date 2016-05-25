@@ -39,4 +39,4 @@ Last day of class, finish codes, had to do work on 2 finals classes, so i couldn
 Working on Arduino to python, difficult work happening right now, trying to make it work.... hope we can.
 
 
-[image ](<a href="http://s569.photobucket.com/user/shaneno1626/media/image1_zpsyseszvzo.jpg.html" target="_blank"><img src="http://i569.photobucket.com/albums/ss134/shaneno1626/image1_zpsyseszvzo.jpg" border="0" alt=" photo image1_zpsyseszvzo.jpg"/></a>)
+(<a href="http://s569.photobucket.com/user/shaneno1626/media/image1_zpsyseszvzo.jpg.html" target="_blank"><img src="http://i569.photobucket.com/albums/ss134/shaneno1626/image1_zpsyseszvzo.jpg" border="0" alt=" photo image1_zpsyseszvzo.jpg"/></a>)
