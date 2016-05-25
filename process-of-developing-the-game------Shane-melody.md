@@ -37,5 +37,4 @@ Last day of class, finish codes, had to do work on 2 finals classes, so i couldn
 
 # FINALS WEEK 
 Working on Arduino to python, difficult work happening right now, trying to make it work.... hope we can.
-
-
+![Work]([URL=http://s569.photobucket.com/user/shaneno1626/media/image1_zpsyseszvzo.jpg.html][IMG]http://i569.photobucket.com/albums/ss134/shaneno1626/image1_zpsyseszvzo.jpg[/IMG][/URL])
