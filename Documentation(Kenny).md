@@ -77,6 +77,8 @@ Depending how well you did and which criminal you successfully or fail to convic
 
 You can literally accuse every character you come across(Except two that I forgot)
 
+![](https://raw.githubusercontent.com/CChiu2/MTEC2280-Project/master/Code%2018.JPG)
+
 but accusing people who for sure is not the murderer have consequences.
 
 ![](https://raw.githubusercontent.com/CChiu2/MTEC2280-Project/master/Code%2019.JPG)
