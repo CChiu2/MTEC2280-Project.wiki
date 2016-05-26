@@ -23,4 +23,5 @@ runs the other if statement also runs...
 and causes the two statement to run together. In order to fix this I added a false to the first statement..
 
 ![](https://raw.githubusercontent.com/CChiu2/MTEC2280-Project/master/Code%203.JPG)
+
 so the first code won't run. Since most of the code are print statement there isn't a great deal of issue. The other problematic area is working with the inventory and the notepad. 
