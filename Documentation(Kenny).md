@@ -35,3 +35,5 @@ Due to the heavily narrative nature of the game majority of the code consist of 
 ![](https://raw.githubusercontent.com/CChiu2/MTEC2280-Project/master/Code%209.JPG)
 
 These are the arrays originally and throughout the game more objects are added...
+
+![](https://raw.githubusercontent.com/CChiu2/MTEC2280-Project/master/Code%208.JPG)
