@@ -58,3 +58,5 @@ The notepad works slightly different than the inventory however. The inventory d
 A small list of some of the notes and testimony:
 
 ![](https://raw.githubusercontent.com/CChiu2/MTEC2280-Project/master/Code%2012.JPG)
+
+![](https://raw.githubusercontent.com/CChiu2/MTEC2280-Project/master/Code%2014.JPG)
