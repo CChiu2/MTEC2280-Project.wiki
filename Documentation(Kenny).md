@@ -12,6 +12,8 @@ Several areas or states that contain hidden dialogue that are triggered by an ad
 
 1. The first person is that the boolean aren't define. In order to fix this, I place the boolean on top of the code and have it as false as a default until it becomes true and execute the if statement.
 
+![](https://raw.githubusercontent.com/CChiu2/MTEC2280-Project/master/Error%201.JPG)
+
 ![](https://raw.githubusercontent.com/CChiu2/MTEC2280-Project/master/Code%205.JPG)
 
 2. The second problem being that when the first if statement such as 
