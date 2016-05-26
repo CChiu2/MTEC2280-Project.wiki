@@ -37,3 +37,4 @@ Due to the heavily narrative nature of the game majority of the code consist of 
 These are the arrays originally and throughout the game more objects are added...
 
 ![](https://raw.githubusercontent.com/CChiu2/MTEC2280-Project/master/Code%208.JPG)
+![](https://raw.githubusercontent.com/CChiu2/MTEC2280-Project/master/Code%2010.JPG)
