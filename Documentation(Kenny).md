@@ -75,5 +75,11 @@ Depending how well you did and which criminal you successfully or fail to convic
 
 ![](https://github.com/CChiu2/MTEC2280-Project/blob/master/Code%2017.JPG)
 
+You can literally accuse every character you come across(Except two that I forgot)
+
+but accusing people who for sure is not the murderer have consequences.
+
+![](https://raw.githubusercontent.com/CChiu2/MTEC2280-Project/master/Code%2019.JPG)
+
 Overall the coding of the game wasn't too problematic. The syntax error heavily stem from misspelling of the word partner to parnter which require finding the typos in control + F which was quite a few as well as some missing colons at the end of if statements or mismatch indentation. The most difficult part of coding this is simply the sheer length. Even without the time.sleep statements the game compose of a total of 3779 lines but since most of them were print statement, not a great deal of trouble was there. 
 
