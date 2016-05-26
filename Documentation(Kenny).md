@@ -16,7 +16,7 @@ Several areas or states that contain hidden dialogue that are triggered by an ad
 
 ![](https://raw.githubusercontent.com/CChiu2/MTEC2280-Project/master/Code%202.JPG)
 
-runs the other if statement...
+runs the other if statement also runs...
 
 ![](https://raw.githubusercontent.com/CChiu2/MTEC2280-Project/master/Code%204.JPG)
 
