@@ -46,3 +46,6 @@ In order to display each of the object in an organized list, a loop was created 
 List of some objects in the game along with their description:
 
 ![](https://raw.githubusercontent.com/CChiu2/MTEC2280-Project/master/Code%207.JPG)
+
+The notepad for the game goes inside the function for the inventory as well. The notepad can be access via the inventory and therefore they are in the same function and same set of loops.
+
