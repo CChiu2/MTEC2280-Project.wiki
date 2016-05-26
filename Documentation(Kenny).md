@@ -31,3 +31,7 @@ and causes the two statement to run together. In order to fix this I added a fal
 so the first code won't run. Since most of the code are print statement there isn't a great deal of issue. The other problematic area is working with the inventory and the notepad. 
 
 Due to the heavily narrative nature of the game majority of the code consist of print statements. The main mechanic lies in the inventory and the notepad system in which the player type in "inventory" or "i" during interview to access inventory and access a list of item which they can view to review any information or evidence they have. The list of item comes from arrays which throughout the game have evidence in the game that are constantly being added to it. 
+
+![](https://raw.githubusercontent.com/CChiu2/MTEC2280-Project/master/Code%209.JPG)
+
+These are the arrays originally and throughout the game more objects are added...
