@@ -49,3 +49,4 @@ List of some objects in the game along with their description:
 
 The notepad for the game goes inside the function for the inventory as well. The notepad can be access via the inventory and therefore they are in the same function and same set of loops.
 
+![](https://github.com/CChiu2/MTEC2280-Project/blob/master/Code%2011.JPG)
