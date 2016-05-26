@@ -1,3 +1,10 @@
+#### Python Game Idea:(Copied from MTEC2280 Repository)
+
+
+https://github.com/CChiu2/MTEC2280.wiki.git
+ Clone in Desktop
+My idea is to create a detective or a investigative type game. Text adventure and this genre of game will work together well overall seeing as it is more dialogue heavy and requires less usage of directions. Instead of a traditional detective game however, it will be taken place in more fantasy and medieval setting where magic is involve and makes the situation slightly more complicated. The game will mostly be interaction through dialogue and securing evidence or testimony that opens up more dialogue choices and eventually leading to the player accusing a killer.
+
 #### Future Development and Expansion
 For our future goal we wish to finish the game with at least two mode of game play. In addition to the regular dialogue required and investigation to obtain any additional evidence, the second mode will be the interrogation in which the player must use deductive reasoning and present the evidence they collected to create additional routes or information to appear. In addition to the area that is already done, there is several more additional area with evidences and witnesses, including the blacksmith, the general store and the church. These area will also have extra dialogue that varies depending on which area you visit first or changes that are caused by information. As of now the evidence list is short, so we want to expand on the item and usage of inventory as the game progresses.
 
