@@ -38,3 +38,11 @@ These are the arrays originally and throughout the game more objects are added..
 
 ![](https://raw.githubusercontent.com/CChiu2/MTEC2280-Project/master/Code%208.JPG)
 ![](https://raw.githubusercontent.com/CChiu2/MTEC2280-Project/master/Code%2010.JPG)
+
+In order to display each of the object in an organized list, a loop was created for until the player types exit and quit the inventory or notepad...
+
+![](https://raw.githubusercontent.com/CChiu2/MTEC2280-Project/master/Code%206.JPG)
+
+List of some objects in the game along with their description:
+
+![](https://raw.githubusercontent.com/CChiu2/MTEC2280-Project/master/Code%207.JPG)
