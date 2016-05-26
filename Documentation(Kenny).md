@@ -65,4 +65,9 @@ The actual game running the notepad:
 
 ![](https://raw.githubusercontent.com/CChiu2/MTEC2280-Project/master/Code%2014.JPG)
 
+In order to finish the game, the player as the detective must find the real culprit of the crime. This is done through series of if and else statement where the player are shown your list of evidence and they must determine which evidence makes sense. By typing in the correct name of the evidence it will trigger the if statement which will be the correct answer and move you closer towards a conviction or an else statement in which the accused will dismiss the unsupported evidence and goes free.
+
+
+
 Overall the coding of the game wasn't too problematic. The syntax error heavily stem from misspelling of the word partner to parnter which require finding the typos in control + F which was quite a few as well as some missing colons at the end of if statements or mismatch indentation. The most difficult part of coding this is simply the sheer length. Even without the time.sleep statements the game compose of a total of 3779 lines but since most of them were print statement, not a great deal of trouble was there. 
+
