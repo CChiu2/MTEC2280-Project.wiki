@@ -59,4 +59,6 @@ A small list of some of the notes and testimony:
 
 ![](https://raw.githubusercontent.com/CChiu2/MTEC2280-Project/master/Code%2012.JPG)
 
+The actual game running the notepad:
+
 ![](https://raw.githubusercontent.com/CChiu2/MTEC2280-Project/master/Code%2014.JPG)
