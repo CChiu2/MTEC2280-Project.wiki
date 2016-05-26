@@ -10,8 +10,6 @@ Besides finishing the code itself we also wish to implement music to the menu th
 ####The Project:
 The project functions to an extend. The testing version and actual version runs without any visible syntax error. There are several oddity such as the repeat of different if statements or if statements that are not suppose to run are running but for the most part the game can run a great deal without hitting an error(on the testing version anyway). Most of it consist of print statement and if statements in nested if statements. 
 
-PICTURE OF IF STATEMENT ALONG WITH BOOLEAN
-
 Several areas or states that contain hidden dialogue that are triggered by an additional boolean was the most problematic for either one or two problem.
 
 1. The first person is that the boolean aren't define. In order to fix this, I place the boolean on top of the code and have it as false as a default until it becomes true and execute the if statement.
