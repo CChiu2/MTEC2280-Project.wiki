@@ -62,3 +62,5 @@ A small list of some of the notes and testimony:
 The actual game running the notepad:
 
 ![](https://raw.githubusercontent.com/CChiu2/MTEC2280-Project/master/Code%2014.JPG)
+
+Overall the coding of the game wasn't too problematic. The syntax error heavily stem from misspelling of the word partner to parnter which require finding the typos in control + F which was quite a few as well as some missing colons at the end of if statements or mismatch indentation. The most difficult part of coding this is simply the sheer length. Even without the time.sleep statements the game compose of a total of 3779 lines but since most of them were print statement, not a great deal of trouble was there. 
