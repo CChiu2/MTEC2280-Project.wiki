@@ -14,14 +14,13 @@ Several areas or states that contain hidden dialogue that are triggered by an ad
 
 2. The second problem being that when the first if statement such as 
 
-PICTURE OF CODE: IF(AREA == 2):
+![](https://raw.githubusercontent.com/CChiu2/MTEC2280-Project/master/Code%202.JPG)
 
 runs the other if statement...
 
-PICTURE OF CODE: IF(AREA == 2 AND SOME BOOLEAN == TRUE):
+![](https://raw.githubusercontent.com/CChiu2/MTEC2280-Project/master/Code%204.JPG)
 
 and causes the two statement to run together. In order to fix this I added a false to the first statement..
 
-PICTURE OF CODE: IF(AREA == 2 AND SOME BOOLEAN == FALSE):
-
+![](https://raw.githubusercontent.com/CChiu2/MTEC2280-Project/master/Code%203.JPG)
 so the first code won't run. Since most of the code are print statement there isn't a great deal of issue. The other problematic area is working with the inventory and the notepad. 
