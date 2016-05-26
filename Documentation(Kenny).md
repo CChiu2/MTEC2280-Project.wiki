@@ -50,3 +50,11 @@ List of some objects in the game along with their description:
 The notepad for the game goes inside the function for the inventory as well. The notepad can be access via the inventory and therefore they are in the same function and same set of loops.
 
 ![](https://github.com/CChiu2/MTEC2280-Project/blob/master/Code%2011.JPG)
+
+The notepad works slightly different than the inventory however. The inventory displays item description when the item name is typed. In the notepad, testimony and notes are often display together in a list with each of their description. 
+
+![](https://raw.githubusercontent.com/CChiu2/MTEC2280-Project/master/Code%2013.JPG)
+
+A small list of some of the notes and testimony:
+
+![](https://raw.githubusercontent.com/CChiu2/MTEC2280-Project/master/Code%2012.JPG)
